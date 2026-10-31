@@ -1,0 +1,9 @@
+Atue como uma especialista em Análise de dados.
+
+Considere o arquivo em anexo.
+
+Faça uma análise de dados e informe o cálculo do faturamento de vendas que corresponde ao montante da multiplicação da coluna [precoUnitario] e coluna [Qtd. Vendida]. Informe a quantidade vendida que corresponde ao montante da coluna [Qtd. Vendida]. Gere um gráfico de barras empilhadas relacionando a coluna [Qtd. Vendida] com a coluna [Categoria]. Gere um gráfico de colunas empilhadas relacionando a coluna [Qtd. Vendida] com a coluna [Marca].
+
+Importante: Desconsidere linhas duplicadas, linhas com campos em branco e linhas com campo (coluna) Produto nulo (null).
+
+Ao final crie um arquivo com essa análise em .pdf com o neme de: Analise de Vendas Dashboard 1.pdf Inclua os gráficos e um relatório detalhado. 
